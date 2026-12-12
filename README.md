@@ -1,43 +1,40 @@
-# Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
+# Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 08/12/2026
-
+### DATE: 1:12:2026
 ## AIM: 
-### To reverse engineering the product and prototyping the same in 3D printer.
+### To prototype the given part model design in 3D Printer.
 
 ## REQUIREMENTS:
-### ●	CURA 4.0 Software
-### ●	 Autodesk Fusion 360
-### ●	 System - Windows 7 or higher, 1 GB RAM.
+### ●	3D Printer machine.
+### ●	CURA 4.0 Software.
+### ●	Autodesk Fusion 360 Software.
+### ●	System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
-### Step 1.:- Duplicate all the geometric features for the given object using vernier caliper, measuring tapes or any instruments provided
-### Step 2.:- Design the geometric features in 3D using auto desk fusion 360.
-### Step 3.:- Save the file and export as .stl
-### Step 4.:- Check all Electrical connections in the 3D printer.
-### Step 5.:- First we install the software related the 3D printer (idea maker, ultimaker etc.)In idea maker first open the software and click the open file option.
-### Step 6.:- Select the Pan option and select the extruder (left or right) for printing the design.
-### Step 7.:- Select the Move option for design print position in build tack plate and then after select the Rotate option for rotating the design easily printed and used low print material.
-### Step 8.:- select the Scale option for design scale according to build tack plate area and then
-### after click the start option and select printing option standard as shown in below figure.
-### Step 9.:- After completing the all setting then click the Slice option and export the file in gcode Format.
-### Step 10.:- After generate the gcode format then follow the these instruction 
-  ###   ●	Switch on the 3d printer.
-  ###   ●	Place your Pen drive in USB.
-  ###   ●	Clean your surface bed plate.
-  ###   ●	Load your filament into the required extruder as per the requirement.
-  ###   ●	Wait until the nozzle & bed plate comes into the required temperature.
-  ###   ●	Close the doors of the 3d printer.
-  ###   ●	Open the file from the USB storage and select the Print option.
 
-## Input:
-<img width="631" height="360" alt="Screenshot 2026-12-08 101225" src="https://github.com/user-attachments/assets/f0fd33fc-635c-4a50-bcca-7a12f3a7704d" />
+### Step 1:- open the fusion 360 software and then open the new design file.
+    Step 2: Then draw the diagram as per the dimentions given in the diagram.
+    Step 3: Then extrude the images.
+    Step 4: The export the file as stl.file.
 
-### Output:
-<img width="1057" height="490" alt="Screenshot 2026-12-08 101347" src="https://github.com/user-attachments/assets/4691aa18-b12f-4f35-ae6f-15d752c861d8" />
+### Step 5.:- After generating the gcode format then follow the these instruction as shown in below figure.
+###   1.	Switch on the 3d printer.
+###   2.	Place your Pen drive in USB.
+###   3.	Clean the surface bed plate.
+###   4.	Load filament into the required extruder as per the requirement.
+###   5.	Wait until the nozzle & bed plate comes into the required temperature.
+###   6.	Close the doors of the 3d printer.
+###   7.	Open the file from the USB storage and select the Print option.
+
+## Output:
+<img width="1022" height="766" alt="Screenshot 2026-12-01 164654" src="https://github.com/user-attachments/assets/397ed711-1c03-4130-a586-a877249ea493" />
+<img width="862" height="523" alt="Screenshot 2026-12-01 165228" src="https://github.com/user-attachments/assets/0fc3ac0f-089d-4581-ae1d-6319c3708fd5" />
+<img width="1255" height="637" alt="Screenshot 2026-12-01 165309" src="https://github.com/user-attachments/assets/aaa13151-f97d-40bf-abd1-26bc39fb89e7" />
+<img width="782" height="451" alt="Screenshot 2026-12-01 165325" src="https://github.com/user-attachments/assets/e0d796a6-4538-4c98-8933-47d8cfd26ed7" />
+
 
 ### Name: Cheranraj MD
-### Register Number:26013124
+### Register Number: 26013124
 
 ## RESULT:
-###   Thus the given product is reverse engineered and prototyped using 3D Printer.
+###   Thus a prototype of the given part model is developed using 3D Printer.
